@@ -1,0 +1,3 @@
+Welcome to the brightui-website wiki!
+
+This is the author's documentation page.
